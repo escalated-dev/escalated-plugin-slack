@@ -62,4 +62,4 @@ This plugin posts ticket events and public replies to Slack, routes them to chan
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
