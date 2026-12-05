@@ -1,6 +1,7 @@
 {
   "name": "@escalated-dev/plugin-slack",
   "version": "0.2.0",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "description": "Slack notifications for ticket events — TypeScript SDK version",
   "main": "build/index.js",
